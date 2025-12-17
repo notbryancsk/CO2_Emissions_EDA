@@ -1,4 +1,4 @@
-# Global Fossil CO₂ Emissions Analysis (2002–2022)
+# Global Fossil CO₂ Emissions Analysis (1750–2021)
 
 ## Overview
 This project performs an exploratory data analysis (EDA) of global CO₂ emissions using 
